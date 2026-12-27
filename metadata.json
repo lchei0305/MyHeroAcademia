@@ -1,0 +1,6 @@
+{
+  "name": "塵世・個性紀元",
+  "description": "3D 上帝模擬與個性文明沙盒：觀察數百位具情緒與記憶的個體自主發展文明、覺醒個性，並創造專屬英雄降臨世界。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
